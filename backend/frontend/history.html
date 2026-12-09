@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F6F5F2">
+  <title>History · Chat with Your Data</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-title-key="historyTitle">
+  <div class="app">
+    <aside class="side" id="side"></aside>
+
+    <div class="main">
+      <div class="topbar lg">
+        <div class="tl">
+          <h1 data-i18n="historyTitle">History</h1>
+          <span class="count" id="count"></span>
+        </div>
+      </div>
+
+      <div class="hist">
+        <div class="hwrap">
+          <label class="hsearch">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.4"/><path d="M15.6 15.6 20 20"/></svg>
+            <input id="search" type="search" data-i18n-ph="searchPh" placeholder="Search your chats">
+          </label>
+          <div id="groups"></div>
+          <div class="empty-state" id="empty" hidden data-i18n="noChats">No chats yet. Ask something in the chat.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/history.js"></script>
+</body>
+</html>

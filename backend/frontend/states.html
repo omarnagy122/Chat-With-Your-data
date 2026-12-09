@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F6F5F2">
+  <title>Banners and toasts · Chat with Your Data</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-title-key="statesTitle">
+  <div class="sheet">
+    <div class="scard2">
+      <h2 data-i18n="statesTitle">Banners and toasts</h2>
+      <p class="sub" data-i18n="statesSub">Every message the backend can send, in the words it already uses. One sheet, reused everywhere.</p>
+
+      <div class="bars">
+        <div class="bar"><span class="lbl" data-i18n="lblOffline">Offline</span><span data-i18n="stOffline">No connection.</span></div>
+        <div class="bar warn">
+          <span class="lbl" data-i18n="lblRate">Rate limit</span>
+          <span data-i18n="stRate">Too many questions.</span>
+          <button class="act" type="button" data-i18n="tryAgain">Try again</button>
+        </div>
+        <div class="bar err"><span class="lbl" data-i18n="lbl503">503</span><span data-i18n="st503">The assistant is unavailable right now.</span></div>
+        <div class="bar">
+          <span class="lbl" data-i18n="lbl401">401</span>
+          <span data-i18n="st401">Your session ended. Sign in again.</span>
+          <button class="act" type="button" data-i18n="signIn">Sign in</button>
+        </div>
+        <div class="bar ok"><span class="lbl" data-i18n="lblToast">Toast</span><span data-i18n="st409">That file is already in your library.</span></div>
+        <div class="bar err"><span class="lbl" data-i18n="lbl415">415</span><span data-i18n="st415">Only PDF, XLSX and XLS files.</span></div>
+        <div class="bar err"><span class="lbl" data-i18n="lbl413">413</span><span data-i18n="st413">That file is over 20 MB.</span></div>
+        <div class="bar err"><span class="lbl" data-i18n="lbl422">422</span><span data-i18n="st422">That file has no readable text.</span></div>
+      </div>
+
+      <div class="filerows">
+        <div class="fr">
+          <span class="nm2">sales-2026.xlsx</span>
+          <span class="right"><span class="badge b-wait"><span class="spin"></span><span data-i18n="stIndexing">Indexing…</span></span><span class="szx" style="font-size:12px;color:var(--ink2)" data-i18n="sz1">84 KB</span></span>
+        </div>
+        <div class="fr">
+          <span class="nm2">scan.pdf</span>
+          <span class="why" data-i18n="noText">No readable text.</span>
+          <span class="right"><span class="badge b-danger" data-i18n="stFailed">Index failed</span><span class="szx" style="font-size:12px;color:var(--ink2)" data-i18n="sz2">3.1 MB</span></span>
+        </div>
+        <div class="fr">
+          <span class="nm2">contract.pdf</span>
+          <span class="right"><span class="badge b-ready" data-i18n="stReady">Ready</span><span class="szx" style="font-size:12px;color:var(--ink2)" data-i18n="sz3">1.2 MB</span></span>
+        </div>
+      </div>
+
+      <p class="note" data-i18n="statesNote">This page is a reference for review, not a screen in the flow.</p>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/theme.js"></script>
+</body>
+</html>

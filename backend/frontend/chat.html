@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F6F5F2">
+  <title>Chat · Chat with Your Data</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-title-key="chatTitleNew">
+  <div class="app">
+    <aside class="side" id="side"></aside>
+
+    <div class="main">
+      <div class="topbar">
+        <div class="tl"><h1 id="conv-title" data-i18n="chatTitleNew">New chat</h1></div>
+        <a class="ghost" href="files.html" id="files-link">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3.5H7.5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V8l-4.5-4.5Z"/><path d="M14 3.5V8h4.5"/></svg>
+          <span data-i18n="navFiles">Files</span>
+        </a>
+      </div>
+
+      <div class="thread center" id="thread">
+        <div class="emptywrap" id="empty">
+          <div class="empty">
+            <h2 data-i18n="emptyTitle">Ask your documents</h2>
+            <p data-i18n="emptyBody">Upload a PDF or a spreadsheet, then ask about it in Arabic or English.</p>
+            <button class="btn-upload" id="upload-btn" type="button">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16.5V4.5M7.5 9 12 4.5 16.5 9M4.5 17.5v1.5a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-1.5"/></svg>
+              <span data-i18n="uploadFile">Upload a file</span>
+            </button>
+            <div class="chips" id="chips">
+              <button class="chip" type="button" data-i18n="chip1">What is the notice period in the contract?</button>
+              <button class="chip" type="button" data-i18n="chip2">Total sales in Q3</button>
+              <button class="chip" type="button" data-i18n="chip3">Who signed the 2026 agreement?</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="composer">
+        <div class="cbar">
+          <button class="clip" id="clip" type="button" data-i18n-aria="attach" aria-label="Attach a file">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 11.6 12 20a5.4 5.4 0 0 1-7.6-7.6l8.8-8.8a3.6 3.6 0 0 1 5.1 5.1l-8.8 8.8a1.8 1.8 0 0 1-2.5-2.5l8.1-8.1"/></svg>
+          </button>
+          <label class="sr-only" for="ask" data-i18n="askPh">Ask about your files</label>
+          <textarea id="ask" rows="1" maxlength="4000" data-i18n-ph="askPh" placeholder="Ask about your files"></textarea>
+          <button class="send off" id="send" type="button" disabled data-i18n-aria="sendLabel" aria-label="Send">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19.5V5M5.5 11.5 12 5l6.5 6.5"/></svg>
+          </button>
+        </div>
+        <div class="chint" id="chint" data-i18n="chint">3 questions a minute. Answers come from your files only.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pop" id="pop" hidden></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/chat.js"></script>
+</body>
+</html>
